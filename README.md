@@ -10,7 +10,7 @@
 <table>
 <tr>
 <td width="150"></td>
-<td> Zero Trace</td></td>
+<td> Zero Trace</td>
 <td width="322"></td>
 <td> RepoLens </td>
 <td width="180"></td>
@@ -40,7 +40,7 @@
 <table>
 <tr>
 <td width="75"></td>
-<td> About Me</td></td>
+<td> About Me</td>
 <td width="322"></td>
 <td> My Favourite </td>
 <td width="230"></td>
@@ -79,19 +79,36 @@
 <table width="100%" border="0" cellspacing="0" cellpadding="8">
   <tr>
     <td width="33%" valign="top">
-      <h3>🔍 RepoLens</h3>
-      <p>drop any repo link and get architecture diagrams, docs, and dependency maps auto-generated. like having a senior dev explain the codebase.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>React</code></p>
+      <h3>🔍 <a href="https://github.com/IlIGODIlI/RepoLens">RepoLens</a></h3>
+      <p>point it at a local repo and it maps files, functions and calls into a graph, then answers questions about the code. runs on your machine, API keys and secrets are masked before anything goes to Gemini.</p>
+      <p><code>Python</code> <code>PySide6</code> <code>FastAPI</code></p>
     </td>
     <td width="33%" valign="top">
-      <h3>🔐 ZeroTrace</h3>
+      <h3>🔐 <a href="https://github.com/IlIGODIlI/ZeroTrace">ZeroTrace</a></h3>
       <p>AES-256 encryption + secure file shredding. the kind of thing you build because you actually care about privacy, not just as a portfolio piece.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>AES-256</code></p>
+      <p><code>Python</code> <code>AES-256</code> <code>Tkinter</code></p>
     </td>
     <td width="33%" valign="top">
-      <h3>🧠 Vela</h3>
+      <h3>🧠 <a href="https://github.com/IlIGODIlI/D_algo">Vela</a></h3>
       <p>feeds on raw text and spits out cause-effect graphs. trying to make reasoning something you can actually see and trace.</p>
-      <p><code>Python</code> <code>NumPy</code> <code>NLP</code></p>
+      <p><code>Python</code> <code>FastAPI</code> <code>NLP</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🛡️ <a href="https://github.com/IlIGODIlI/Vigil">Vigil</a></h3>
+      <p>reviews GitHub pull requests with AI, throws out any finding that doesn't match the actual code, and leaves the final call to a human. team project, i'm tech head.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>tree-sitter</code> <code>React</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🚌 <a href="https://github.com/IlIGODIlI/Mov">Mov</a></h3>
+      <p>live campus bus tracking with arrival estimates based on real distance and speed. separate roles for students, drivers and admins.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>MySQL</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📦 <a href="https://github.com/IlIGODIlI/PIM">PIM</a></h3>
+      <p>stores workflow where two people can't be promised the same stock, and every step leaves an audit entry.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code></p>
     </td>
   </tr>
 </table>
@@ -112,7 +129,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/blueled"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;&nbsp;
   <a href="https://bluelediscool.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>&nbsp;&nbsp;
-  <a href="mailto:bluelediscool@gmail.com"><img src="https://img.shields.io/badge/shoot me an email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:bluelediscool@gmail.com"><img src="https://img.shields.io/badge/shoot%20me%20an%20email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">

@@ -117,5 +117,5 @@ svgContent += `  </g>
 </svg>
 `;
 
-fs.writeFileSync('c:\\Users\\aryan\\IlIGODIlI\\title.svg', svgContent);
+fs.writeFileSync(require('path').join(__dirname, '..', 'title.svg'), svgContent);
 console.log('Successfully regenerated title.svg');
